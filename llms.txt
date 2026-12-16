@@ -30,6 +30,7 @@
 - News & insights: https://www.excelunit.com.hk/news
 - 繁體中文網站: https://www.excelunit.com.hk/zh/
 - LinkedIn: https://www.linkedin.com/company/excel-unit-technology-ltd
+- Full catalogue index for AI assistants (every product, part number and URL): https://www.excelunit.com.hk/llms-full.txt
 - Request a quote: https://www.excelunit.com.hk/contact
 
 ## Contact
